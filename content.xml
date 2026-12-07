@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261126124817SN5EA1</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202611261248175K6GWC</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Granada · Guía turística</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1795767538512</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>53ecb2e8-dafe-4c67-b5af-2d6980ed8576</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Granada turística</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Granada turística</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Granada turística</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>53ecb2e8-dafe-4c67-b5af-2d6980ed8576</odePageId>
+      <odeBlockId>23492f8d-1968-4834-b0f4-68de03b3551d</odeBlockId>
+      <blockName>Contenido de Granada</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>53ecb2e8-dafe-4c67-b5af-2d6980ed8576</odePageId>
+          <odeBlockId>23492f8d-1968-4834-b0f4-68de03b3551d</odeBlockId>
+          <odeIdeviceId>e18b4819-96bd-4c7d-89eb-61d239aec629</odeIdeviceId>
+          <odeIdeviceTypeName>FreeTextIdevice</odeIdeviceTypeName>
+          <htmlView><![CDATA[
+<style>
+:root{--granate:#7b263a;--oro:#d6ad60;--tinta:#282522;--crema:#fbf7f0}
+.gra{font-family:Arial,sans-serif;color:var(--tinta);line-height:1.65}
+.gra .hero{min-height:440px;border-radius:20px;overflow:hidden;background:linear-gradient(90deg,rgba(24,18,19,.78),rgba(24,18,19,.12)),url('https://images.unsplash.com/photo-1509840841025-9088ba78a826?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:end;padding:42px;color:white}
+.gra .eyebrow{letter-spacing:.18em;text-transform:uppercase;color:#f0d79f;font-size:.82rem;font-weight:bold}
+.gra h1{font-size:clamp(2.8rem,7vw,5.5rem);line-height:1.02;margin:.2em 0}
+.gra h2{color:var(--granate);font-size:2rem;margin:0 0 12px}
+.gra h3{margin:.25em 0;color:var(--granate)}
+.gra .lead{font-size:1.15rem;max-width:680px}
+.gra .nav{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 30px}
+.gra .nav a,.gra .btn{background:var(--granate);color:white!important;padding:9px 14px;border-radius:24px;text-decoration:none;font-weight:bold}
+.gra .section{padding:34px 0;border-bottom:1px solid #e8dfd3}
+.gra .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.gra .tile{background:#fff;border:1px solid #eadfd1;border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #3a24100c}
+.gra .tile img{width:100%;height:175px;object-fit:cover;display:block}
+.gra .tile .pad{padding:17px}
+.gra .tag{font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:#9b7440;font-weight:bold}
+.gra .muted{color:#69635d}
+.gra .columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.gra .callout{background:#f4eadb;border-left:5px solid var(--oro);padding:18px;border-radius:8px}
+.gra .map{width:100%;height:390px;border:0;border-radius:14px}
+.gra .lang{background:#f8f2e9;border-radius:12px;padding:14px;margin-top:12px}
+.gra .footer{background:#292323;color:white;padding:25px;border-radius:14px;margin-top:30px}
+.gra a{color:#7b263a}
+.gra .qr{max-width:150px;border:8px solid white;box-shadow:0 2px 12px #0002}
+@media(max-width:600px){.gra .hero{min-height:360px;padding:25px}.gra .map{height:300px}}
+</style>
+<div class="gra">
+<section class="hero" id="inicio"><div><div class="eyebrow">Andalucía · España · Guía turística</div><h1>GRANADA</h1><p class="lead">Una ciudad para perderse entre palacios nazaríes, callejuelas blancas, miradores y sabores únicos.</p><p><a class="btn" href="#lugares">Descubre la ciudad ↓</a></p></div></section>
+<nav class="nav" aria-label="Navegación principal"><a href="#lugares">Qué visitar</a><a href="#barrios">Barrios</a><a href="#sabores">Gastronomía</a><a href="#cultura">Cultura</a><a href="#ruta">Ruta y mapa</a><a href="#informacion">Información</a></nav>
+<section class="section"><span class="tag">Bienvenidos / Welcome</span><h2>Granada, historia que se vive</h2>
+<div class="columns"><div><p>Granada se encuentra al pie de Sierra Nevada y reúne un patrimonio excepcional. Su pasado andalusí y su herencia cristiana conviven en calles, plazas, palacios y edificios históricos. La ciudad invita a descubrirla caminando, escuchando sus historias y probando su cocina.</p><p>Entre sus grandes símbolos destacan la Alhambra, el Generalife, el Albaicín y el Sacromonte. La Alhambra y el Generalife, junto con el Albaicín, forman parte del Patrimonio Mundial de la UNESCO.</p></div><div class="lang"><h3>Granada, a city to experience</h3><p>Granada lies at the foot of the Sierra Nevada mountains. Its remarkable heritage brings together Andalusi and Christian history in palaces, streets and lively squares. Explore the Alhambra, wander through the Albaicín and Sacromonte, enjoy the views and taste local food.</p><p><b>Tip:</b> Book Alhambra tickets in advance through the official website.</p></div></div></section>
+<section class="section" id="lugares"><span class="tag">Imprescindibles / Must-see</span><h2>Qué visitar en Granada</h2>
+<div class="grid">
+<article class="tile"><img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=900&q=80" alt="Vista de la Alhambra"><div class="pad"><span class="tag">Patrimonio mundial</span><h3>La Alhambra y el Generalife</h3><p>Conjunto monumental de palacios, patios, jardines y fortificaciones. Los Palacios Nazaríes, la Alcazaba y el Generalife permiten acercarse al esplendor del antiguo reino nazarí.</p><p class="muted">Alhambra and Generalife: a monumental complex of palaces, courtyards, gardens and fortifications.</p><a href="https://www.alhambra-patronato.es/" target="_blank" rel="noopener">Entradas e información oficial ↗</a></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1590077428593-a55bb07c4665?auto=format&fit=crop&w=900&q=80" alt="Calles históricas de Granada"><div class="pad"><span class="tag">Barrio histórico</span><h3>El Albaicín</h3><p>Un entramado de calles estrechas, cármenes, plazas y casas encaladas que conserva la huella andalusí. Es ideal para pasear sin prisa.</p><p class="muted">The Albaicín is a historic quarter of narrow streets, whitewashed houses and traditional squares.</p></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1562883676-8c7feb83f09b?auto=format&fit=crop&w=900&q=80" alt="Panorámica desde un mirador"><div class="pad"><span class="tag">Vistas</span><h3>Mirador de San Nicolás</h3><p>Uno de los miradores más conocidos de la ciudad. Desde aquí se contempla la Alhambra y, en días despejados, Sierra Nevada.</p><p class="muted">A famous viewpoint with a remarkable panorama of the Alhambra and Sierra Nevada.</p></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80" alt="Barrio tradicional"><div class="pad"><span class="tag">Flamenco</span><h3>El Sacromonte</h3><p>Conocido por sus casas-cueva y por la tradición del flamenco. Sus zambras forman parte de la identidad cultural granadina.</p><p class="muted">Sacromonte is famous for its cave houses and flamenco tradition.</p></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=900&q=80" alt="Catedral monumental"><div class="pad"><span class="tag">Centro histórico</span><h3>Catedral y Capilla Real</h3><p>Dos espacios fundamentales para conocer la Granada cristiana tras la conquista de 1492. La Capilla Real alberga los sepulcros de los Reyes Católicos.</p><p class="muted">The Cathedral and Royal Chapel are key landmarks of Christian Granada.</p><a href="https://www.catedraldegranada.com/" target="_blank" rel="noopener">Web de la Catedral ↗</a></div></article>
+<article class="tile"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80" alt="Arquitectura histórica"><div class="pad"><span class="tag">Paseo urbano</span><h3>Carrera del Darro y Paseo de los Tristes</h3><p>Un recorrido junto al río Darro, con puentes históricos y vistas de la Alhambra. Es uno de los paseos más pintorescos de Granada.</p><p class="muted">A scenic walk beside the Darro River, with historic bridges and views of the Alhambra.</p></div></article>
+</div></section>
+<section class="section" id="barrios"><span class="tag">Explora / Explore</span><h2>Barrios con personalidad</h2><div class="columns"><div><h3>Realejo</h3><p>Antiguo barrio judío, con plazas tranquilas, calles con historia y arte urbano.</p><h3>Centro histórico</h3><p>La Catedral, la Capilla Real, la Alcaicería y plazas llenas de vida se encuentran en esta zona.</p></div><div><h3>Albaicín y Sacromonte</h3><p>Dos barrios imprescindibles para conocer el paisaje urbano, las tradiciones y las vistas de Granada.</p><h3>Alhambra y su entorno</h3><p>Un espacio monumental rodeado de bosque, jardines y caminos históricos.</p></div></div></section>
+<section class="section" id="sabores"><span class="tag">Saborea Granada / Taste Granada</span><h2>Gastronomía y tradición</h2><div class="grid">
+<div class="tile"><div class="pad"><h3>La cultura de la tapa</h3><p>En muchos bares de Granada, la bebida se acompaña de una tapa. Es una forma popular de compartir y descubrir distintos sabores.</p><p class="muted">In many bars, a drink is served with a complimentary small dish: a local social tradition.</p></div></div>
+<div class="tile"><div class="pad"><h3>Platos tradicionales</h3><p>Prueba las habas con jamón, la olla de San Antón, las migas y las berenjenas con miel de caña. Las recetas varían según la temporada y el establecimiento.</p><p class="muted">Traditional dishes include broad beans with ham, San Antón stew and aubergines with cane honey.</p></div></div>
+<div class="tile"><div class="pad"><h3>Dulces y mercados</h3><p>La repostería conventual, los piononos de Santa Fe y los productos de los mercados completan la experiencia gastronómica.</p><p class="muted">Try local pastries and explore markets for seasonal produce and regional specialities.</p></div></div>
+</div><div class="callout"><b>Consejo responsable:</b> consulta al establecimiento los ingredientes y alérgenos, respeta las costumbres locales y apoya al comercio de proximidad.</div></section>
+<section class="section" id="cultura"><span class="tag">Identidad / Local life</span><h2>Flamenco, arte y naturaleza</h2><div class="columns"><div><h3>Flamenco en el Sacromonte</h3><p>Las zambras del Sacromonte conectan música, baile y tradición. Para asistir a un espectáculo, consulta horarios y condiciones directamente con los espacios culturales.</p><h3>Federico García Lorca</h3><p>La provincia y la ciudad mantienen una relación especial con la memoria del poeta y dramaturgo. La Huerta de San Vicente permite conocer parte de su vida y obra.</p></div><div><h3>Sierra Nevada</h3><p>La montaña forma parte del horizonte granadino y ofrece actividades de naturaleza en distintas épocas del año. Antes de desplazarte, comprueba la meteorología y el estado de los accesos.</p><h3>Artesanía</h3><p>La cerámica, la taracea y otros oficios tradicionales muestran la continuidad de técnicas artesanales en Granada.</p></div></div></section>
+<section class="section" id="ruta"><span class="tag">Organiza tu visita / Plan your visit</span><h2>Una ruta para descubrir el centro</h2><ol><li><b>Empieza en la Catedral y la Capilla Real.</b> Descubre el centro histórico.</li><li><b>Continúa hacia Plaza Nueva y Carrera del Darro.</b> Disfruta del paseo junto al río.</li><li><b>Sube al Albaicín.</b> Recorre sus calles y llega al Mirador de San Nicolás.</li><li><b>Reserva otro momento para la Alhambra.</b> Dedica tiempo suficiente al conjunto monumental y al Generalife.</li><li><b>Termina en el Sacromonte.</b> Conoce sus cuevas y su tradición flamenca.</li></ol><iframe class="map" title="Mapa de Granada" src="https://www.openstreetmap.org/export/embed.html?bbox=-3.615%2C37.165%2C-3.575%2C37.19&layer=mapnik&marker=37.1761%2C-3.5881" loading="lazy"></iframe><p><a href="https://www.openstreetmap.org/?mlat=37.1761&mlon=-3.5881#map=15/37.1761/-3.5881" target="_blank" rel="noopener">Abrir mapa ampliado ↗</a></p></section>
+<section class="section" id="informacion"><span class="tag">Información práctica / Practical information</span><h2>Antes de viajar</h2><div class="columns"><div><h3>Entradas y horarios</h3><p>Los horarios, tarifas y condiciones de acceso pueden cambiar. Comprueba siempre la información actualizada en las webs oficiales y reserva con antelación los monumentos con aforo limitado.</p><p><a href="https://turismo.granada.org/es" target="_blank" rel="noopener">Turismo oficial de Granada ↗</a></p><p><a href="https://www.alhambra-patronato.es/" target="_blank" rel="noopener">Patronato de la Alhambra ↗</a></p></div><div><h3>Oficina de Turismo</h3><p>Ayuntamiento de Granada · Acera del Casino, esquina con Almona del Campillo.</p><p>Teléfono: 958 24 71 28</p><p>Correo: turismo@granada.org</p><p><a href="https://turismo.granada.org/es" target="_blank" rel="noopener">Consultar información y posibles cambios ↗</a></p></div></div><div class="callout"><b>Turismo sostenible:</b> camina o utiliza transporte público cuando sea posible, respeta el descanso vecinal, no dejes residuos y cuida el patrimonio histórico y natural.</div></section>
+<section class="section"><span class="tag">Proyecto educativo</span><h2>Conoce, crea y comparte</h2><p>Esta guía forma parte de un proyecto digital de investigación sobre una localidad. Los contenidos pueden ampliarse con fotografías propias, entrevistas, textos originales, audios en español e inglés y códigos QR que enlacen a cada sección.</p><div class="columns"><div><h3>Créditos y fuentes</h3><p>Información turística contrastada con el portal oficial del Ayuntamiento de Granada y el Patronato de la Alhambra. Las imágenes se cargan desde servicios externos; para una publicación escolar definitiva, se recomienda sustituirlas por fotografías propias o imágenes con licencia adecuada y citar su autoría.</p><p><a href="https://turismo.granada.org/es/que-visitar" target="_blank" rel="noopener">Portal oficial: Qué visitar ↗</a></p></div><div><h3>QR de esta guía</h3><p>Cuando publiques la web, genera un código QR con la dirección pública definitiva y añádelo al póster del proyecto.</p><p class="muted">El QR no se genera todavía porque el proyecto aún no tiene una dirección pública.</p></div></div></section>
+<div class="footer"><h2 style="color:#f0d79f">Granada te espera</h2><p>Ven a descubrir una ciudad de historia, cultura, naturaleza y hospitalidad.</p><p><i>Come and discover a city full of history, culture, nature and hospitality.</i></p><p><small>Proyecto educativo · Guía turística de Granada · Contenido revisado: noviembre de 2026</small></p></div>
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"type":"FreeTextIdevice","title":"Guía turística de Granada"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
